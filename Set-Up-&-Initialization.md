@@ -1,3 +1,16 @@
+# Requirements
+Aether Framework is written in `C++ 17` and for now, the it has been compiled only to `Windows x32 & x64` and using `Microsoft Visual Studio Compiler`.
+
+# Set Up
+First of all, download the library using the link from README.md file. The folder should contain `include` and `bin` directories.
+Inside the bin folder, you will find all of the libraries needed for the framework to compile. Aether Framework itself comes with both Debug and Release builds.
+### Project
+- Create a new project in **Visual Studio** and open **Project Properties**
+- **[Configuration Properties/General]** Set it's C++ standard to at least `ISO C++17`
+- **[C/C++/General]** Add an additional include directory `Your\Directory\Aether Framework\include\`, so that the framework's `include` folder is there 
+- **[Linker/General]** Add an additional library directory, where you will put all the `.lib` files 
+- **[Linker/Input]** Add `AetherFramework-x32-Debug.lib;openal32.lib;libsndfile-1.lib;freetype.lib;glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;` to additional dependencies, For win32 and 64, there are two debug builds: `AetherFramework-x32-Debug.lib` and `AetherFramework-x64-Debug.lib`, you can also use `AetherFramework-x$(PlatformArchitecture)-$(Configuration).lib` macro for all modes
+
 # Simplest Project
 ```cpp
 
