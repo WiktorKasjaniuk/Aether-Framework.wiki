@@ -8,7 +8,7 @@ struct MyLayer : public ae::Layer {
 
 	MyLayer() {
 
-		// set it's size (Sprite can detect it automaticly depending on the texture size, but it's always better to set it manually)
+		// set sprite's size (Sprite can detect it automaticly depending on the texture size, but it's always better to set it manually)
 		sprite.SetSize(ae::Vector2f(500.f, 500.f));
 
 		// retrieve a reference to the texture from AssetManager, and tell the sprite to use it
