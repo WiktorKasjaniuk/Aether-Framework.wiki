@@ -10,6 +10,7 @@ Inside the bin folder, you will find all of the libraries needed for the framewo
 - **[C/C++/General]** Add an additional include directory `Your\Directory\Aether Framework\include\`, so that the framework's `include` folder is there 
 - **[Linker/General]** Add an additional library directory, where you will put all the `.lib` files 
 - **[Linker/Input]** Add `AetherFramework-x32-Debug.lib;openal32.lib;libsndfile-1.lib;freetype.lib;glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;gdi32.lib;` to additional dependencies, For win32 and 64, there are two debug builds: `AetherFramework-x32-Debug.lib` and `AetherFramework-x64-Debug.lib`, you can also use `AetherFramework-x$(PlatformArchitecture)-$(Configuration).lib` macro for all modes
+- And for the last thing: remember to put the `.dll` files into your output directory, so that the `.exe` files are with them
 
 # Simplest Project
 ```cpp
@@ -71,7 +72,7 @@ struct MyScene : public ae::Scene {
 		float some_normalized_value = sin(ae::Application.GetRunTime().GetSeconds()) / 2.f + 0.5f;
 
 		ae::Color color = ae::Color::Black;
-		color.g = some_normalized_value * 255;
+		color.g = 255 * some_normalized_value;
 
 		layer->sprite.SetColor(color);
 	}
